@@ -5,7 +5,7 @@
 I'm a first-year BSIT student at NU Clark. When I'm off the laptop, I'm out on my
 bike, taking photos, or editing videos.
 
-This profile is mostly Java lab work from my class and side projects in Astro and Tailwind. Just trying to build things that look decent and don't break.
+This profile is mostly Java lab work from my class and side projects in Astro and Tailwind. Just trying to build and experiment things for me to discover something new.
 
 ## Repos
 
